@@ -1,0 +1,24 @@
+{
+  "name": "zepto-backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node Index.js",
+    "start": "node Index.js",
+    "test": "node --check Index.js && node --check Config/db.js && node --check Controller/UserController.js && node --check Models/UserModel.js && node --check Routes/UserRoutes.js && node test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mongoose": "^9.8.0",
+    "mysql2": "^3.23.1",
+    "sequelize": "^6.37.8"
+  }
+}
